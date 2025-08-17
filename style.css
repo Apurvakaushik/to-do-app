@@ -1,0 +1,136 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f8ede3, #e3d5ca, #d6ccc2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px; /* breathing space */
+  color: #4a3f35;
+}
+
+/* App Container */
+.todo-app {
+  background: #fffaf6;
+  width: 420px;   /* thoda wide look */
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+  text-align: center;
+}
+
+/* Title */
+.todo-app h1 {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #5c4d42;
+  letter-spacing: 1px;
+}
+
+/* Input area */
+.input-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #d6ccc2;
+  border-radius: 12px;
+  outline: none;
+  background: #f0ebe3;
+  transition: all 0.2s ease;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  border-color: #b08968;
+  background: #fff;
+}
+
+/* Add button */
+.input-group button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #b08968;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-size: 15px;
+}
+
+.input-group button:hover {
+  background: #7f5539;
+}
+
+/* Task list */
+ul {
+  list-style: none;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;   /* gap between tasks */
+}
+
+ul li {
+  background: #f5ebe0;
+  padding: 12px 18px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+ul li:hover {
+  background: #eaddcf;
+}
+
+/* Task text */
+ul li span {
+  flex: 1;
+  text-align: left;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Delete button */
+ul li button {
+  border: none;
+  background: transparent;
+  color: #9c6644;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 16px;
+}
+
+ul li button:hover {
+  color: #7f5539;
+}
+
+/* Clear All button */
+#clearAll {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 14px;
+  background: #e3d5ca;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 15px;
+}
+
+#clearAll:hover {
+  background: #d6ccc2;
+}
